@@ -3388,5 +3388,56 @@
       "race_volatility": 3.947,
       "is_volatile_race": true
     }
+  },
+  "202607040311": {
+    "race_name": "中日新聞杯",
+    "race_date": "2026-12-12",
+    "start_time": "",
+    "venue": "中京",
+    "course_info": "",
+    "honmei": null,
+    "taikou": null,
+    "ana": null,
+    "predicted_top3_nums": [],
+    "predicted_top5_nums": [],
+    "predicted_top5": [],
+    "ev_top3": [],
+    "dangerous_horses": [],
+    "ai_comments": {},
+    "status": "upcoming"
+  },
+  "202606050411": {
+    "race_name": "カペラS",
+    "race_date": "2026-12-12",
+    "start_time": "",
+    "venue": "中山",
+    "course_info": "",
+    "honmei": null,
+    "taikou": null,
+    "ana": null,
+    "predicted_top3_nums": [],
+    "predicted_top5_nums": [],
+    "predicted_top5": [],
+    "ev_top3": [],
+    "dangerous_horses": [],
+    "ai_comments": {},
+    "status": "upcoming"
+  },
+  "202609050411": {
+    "race_name": "阪神JF",
+    "race_date": "2026-12-12",
+    "start_time": "",
+    "venue": "阪神",
+    "course_info": "",
+    "honmei": null,
+    "taikou": null,
+    "ana": null,
+    "predicted_top3_nums": [],
+    "predicted_top5_nums": [],
+    "predicted_top5": [],
+    "ev_top3": [],
+    "dangerous_horses": [],
+    "ai_comments": {},
+    "status": "upcoming"
   }
 }
