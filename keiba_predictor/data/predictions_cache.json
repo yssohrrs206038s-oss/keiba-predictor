@@ -1875,5 +1875,1661 @@
       "race_volatility": 3.486,
       "is_volatile_race": true
     }
+  },
+  "202606050804": {
+    "race_name": "2歳1勝クラス",
+    "race_date": "2026-12-27",
+    "start_time": "11:20",
+    "venue": "中山",
+    "course_info": "芝1200m",
+    "honmei": {
+      "horse_number": 8,
+      "horse_name": "ユウライクスター",
+      "prob": 0.4302
+    },
+    "taikou": {
+      "horse_number": 6,
+      "horse_name": "スマートブライド",
+      "prob": 0.3675
+    },
+    "ana": {
+      "horse_number": 11,
+      "horse_name": "ポッドビート",
+      "prob": 0.3458
+    },
+    "predicted_top3_nums": [
+      8,
+      6,
+      11
+    ],
+    "predicted_top5_nums": [
+      8,
+      6,
+      11,
+      7,
+      9,
+      3
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 8,
+        "horse_name": "ユウライクスター",
+        "ev_score": 8.347,
+        "prob": 0.4302
+      },
+      {
+        "horse_number": 6,
+        "horse_name": "スマートブライド",
+        "ev_score": 7.129,
+        "prob": 0.3675
+      },
+      {
+        "horse_number": 11,
+        "horse_name": "ポッドビート",
+        "ev_score": 6.709,
+        "prob": 0.3458
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 2,
+    "confidence_stars": "★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（クラス戦: 特別戦/重賞に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "8": {
+        "horse_name": "ユウライクスター",
+        "top3_rate": 0.658,
+        "top3_std": 0.015,
+        "is_stable": true,
+        "out_of_board_rate": 0.194,
+        "variance": 2.92,
+        "scenario": {
+          "high_pace": 0.66,
+          "slow_pace": 0.66,
+          "normal": 0.66
+        }
+      },
+      "6": {
+        "horse_name": "スマートブライド",
+        "top3_rate": 0.445,
+        "top3_std": 0.021,
+        "is_stable": true,
+        "out_of_board_rate": 0.363,
+        "variance": 3.521,
+        "scenario": {
+          "high_pace": 0.45,
+          "slow_pace": 0.45,
+          "normal": 0.43
+        }
+      },
+      "11": {
+        "horse_name": "ポッドビート",
+        "top3_rate": 0.362,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.435,
+        "variance": 3.678,
+        "scenario": {
+          "high_pace": 0.36,
+          "slow_pace": 0.36,
+          "normal": 0.37
+        }
+      },
+      "7": {
+        "horse_name": "ライフイズアソング",
+        "top3_rate": 0.277,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.516,
+        "variance": 3.854,
+        "scenario": {
+          "high_pace": 0.26,
+          "slow_pace": 0.28,
+          "normal": 0.29
+        }
+      },
+      "9": {
+        "horse_name": "リコルディオーロ",
+        "top3_rate": 0.253,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.561,
+        "variance": 3.913,
+        "scenario": {
+          "high_pace": 0.25,
+          "slow_pace": 0.25,
+          "normal": 0.26
+        }
+      },
+      "race_volatility": 3.68,
+      "is_volatile_race": true
+    }
+  },
+  "202606050807": {
+    "race_name": "3歳以上1勝クラス",
+    "race_date": "2026-12-27",
+    "start_time": "13:10",
+    "venue": "中山",
+    "course_info": "芝1200m",
+    "honmei": {
+      "horse_number": 1,
+      "horse_name": "アイアンパイク",
+      "prob": 0.503
+    },
+    "taikou": {
+      "horse_number": 2,
+      "horse_name": "シュヴァルツシルト",
+      "prob": 0.4976
+    },
+    "ana": {
+      "horse_number": 12,
+      "horse_name": "ホウオウザロイヤル",
+      "prob": 0.4935
+    },
+    "predicted_top3_nums": [
+      1,
+      2,
+      12
+    ],
+    "predicted_top5_nums": [
+      1,
+      2,
+      12,
+      9,
+      15,
+      3
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 6,
+        "horse_name": "ナインオブレター",
+        "ev_score": 10.368,
+        "prob": 0.1096
+      },
+      {
+        "horse_number": 13,
+        "horse_name": "ミスタートントン",
+        "ev_score": 8.425,
+        "prob": 0.2866
+      },
+      {
+        "horse_number": 16,
+        "horse_name": "カップッチョ",
+        "ev_score": 7.229,
+        "prob": 0.0594
+      }
+    ],
+    "ana_horse_num": 6,
+    "is_grade": false,
+    "confidence": 4,
+    "confidence_stars": "★★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（クラス戦: 特別戦/重賞に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "1": {
+        "horse_name": "アイアンパイク",
+        "top3_rate": 0.582,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.199,
+        "variance": 2.379,
+        "scenario": {
+          "high_pace": 0.59,
+          "slow_pace": 0.58,
+          "normal": 0.58
+        }
+      },
+      "2": {
+        "horse_name": "シュヴァルツシルト",
+        "top3_rate": 0.571,
+        "top3_std": 0.021,
+        "is_stable": true,
+        "out_of_board_rate": 0.21,
+        "variance": 2.378,
+        "scenario": {
+          "high_pace": 0.59,
+          "slow_pace": 0.57,
+          "normal": 0.56
+        }
+      },
+      "12": {
+        "horse_name": "ホウオウザロイヤル",
+        "top3_rate": 0.552,
+        "top3_std": 0.025,
+        "is_stable": true,
+        "out_of_board_rate": 0.215,
+        "variance": 2.393,
+        "scenario": {
+          "high_pace": 0.54,
+          "slow_pace": 0.55,
+          "normal": 0.57
+        }
+      },
+      "9": {
+        "horse_name": "アンプイットアップ",
+        "top3_rate": 0.464,
+        "top3_std": 0.017,
+        "is_stable": true,
+        "out_of_board_rate": 0.281,
+        "variance": 2.558,
+        "scenario": {
+          "high_pace": 0.45,
+          "slow_pace": 0.47,
+          "normal": 0.47
+        }
+      },
+      "15": {
+        "horse_name": "ノボリフジ",
+        "top3_rate": 0.303,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.429,
+        "variance": 2.77,
+        "scenario": {
+          "high_pace": 0.3,
+          "slow_pace": 0.3,
+          "normal": 0.31
+        }
+      },
+      "race_volatility": 2.575,
+      "is_volatile_race": true
+    }
+  },
+  "202606050808": {
+    "race_name": "ハッピーエンドC",
+    "race_date": "2026-12-27",
+    "start_time": "13:40",
+    "venue": "中山",
+    "course_info": "芝1800m",
+    "honmei": {
+      "horse_number": 6,
+      "horse_name": "ユイノマチブセ",
+      "prob": 0.3492
+    },
+    "taikou": {
+      "horse_number": 1,
+      "horse_name": "ナイトスラッガー",
+      "prob": 0.2914
+    },
+    "ana": {
+      "horse_number": 4,
+      "horse_name": "ファンタイムギフト",
+      "prob": 0.289
+    },
+    "predicted_top3_nums": [
+      6,
+      1,
+      4
+    ],
+    "predicted_top5_nums": [
+      6,
+      1,
+      4,
+      12,
+      8,
+      3
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 6,
+        "horse_name": "ユイノマチブセ",
+        "ev_score": 6.775,
+        "prob": 0.3492
+      },
+      {
+        "horse_number": 1,
+        "horse_name": "ナイトスラッガー",
+        "ev_score": 5.652,
+        "prob": 0.2914
+      },
+      {
+        "horse_number": 4,
+        "horse_name": "ファンタイムギフト",
+        "ev_score": 5.607,
+        "prob": 0.289
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 1,
+    "confidence_stars": "★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "6": {
+        "horse_name": "ユイノマチブセ",
+        "top3_rate": 0.44,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.399,
+        "variance": 4.072,
+        "scenario": {
+          "high_pace": 0.44,
+          "slow_pace": 0.43,
+          "normal": 0.45
+        }
+      },
+      "1": {
+        "horse_name": "ナイトスラッガー",
+        "top3_rate": 0.261,
+        "top3_std": 0.016,
+        "is_stable": true,
+        "out_of_board_rate": 0.592,
+        "variance": 4.448,
+        "scenario": {
+          "high_pace": 0.25,
+          "slow_pace": 0.27,
+          "normal": 0.26
+        }
+      },
+      "4": {
+        "horse_name": "ファンタイムギフト",
+        "top3_rate": 0.243,
+        "top3_std": 0.021,
+        "is_stable": true,
+        "out_of_board_rate": 0.607,
+        "variance": 4.402,
+        "scenario": {
+          "high_pace": 0.24,
+          "slow_pace": 0.23,
+          "normal": 0.26
+        }
+      },
+      "12": {
+        "horse_name": "レッドベルダンス",
+        "top3_rate": 0.219,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.624,
+        "variance": 4.421,
+        "scenario": {
+          "high_pace": 0.2,
+          "slow_pace": 0.23,
+          "normal": 0.23
+        }
+      },
+      "8": {
+        "horse_name": "アイファーシャドー",
+        "top3_rate": 0.215,
+        "top3_std": 0.017,
+        "is_stable": true,
+        "out_of_board_rate": 0.645,
+        "variance": 4.456,
+        "scenario": {
+          "high_pace": 0.21,
+          "slow_pace": 0.21,
+          "normal": 0.22
+        }
+      },
+      "race_volatility": 4.326,
+      "is_volatile_race": true
+    }
+  },
+  "202606050809": {
+    "race_name": "グッドラックHC",
+    "race_date": "2026-12-27",
+    "start_time": "14:15",
+    "venue": "中山",
+    "course_info": "芝2500m",
+    "honmei": {
+      "horse_number": 3,
+      "horse_name": "ピックデムッシュ",
+      "prob": 0.807
+    },
+    "taikou": {
+      "horse_number": 8,
+      "horse_name": "イブキ",
+      "prob": 0.7171
+    },
+    "ana": {
+      "horse_number": 5,
+      "horse_name": "エーデルゼーレ",
+      "prob": 0.6676
+    },
+    "predicted_top3_nums": [
+      3,
+      8,
+      5
+    ],
+    "predicted_top5_nums": [
+      3,
+      8,
+      5,
+      6,
+      14,
+      11
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 7,
+        "horse_name": "ウインマイルート",
+        "ev_score": 9.904,
+        "prob": 0.2476
+      },
+      {
+        "horse_number": 11,
+        "horse_name": "ヴァイザーバルコ",
+        "ev_score": 7.665,
+        "prob": 0.4563
+      },
+      {
+        "horse_number": 12,
+        "horse_name": "ジュンライデン",
+        "ev_score": 7.074,
+        "prob": 0.2876
+      }
+    ],
+    "ana_horse_num": 7,
+    "is_grade": false,
+    "confidence": 4,
+    "confidence_stars": "★★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "3": {
+        "horse_name": "ピックデムッシュ",
+        "top3_rate": 0.949,
+        "top3_std": 0.009,
+        "is_stable": true,
+        "out_of_board_rate": 0.003,
+        "variance": 0.93,
+        "scenario": {
+          "high_pace": 0.95,
+          "slow_pace": 0.95,
+          "normal": 0.95
+        }
+      },
+      "8": {
+        "horse_name": "イブキ",
+        "top3_rate": 0.821,
+        "top3_std": 0.017,
+        "is_stable": true,
+        "out_of_board_rate": 0.023,
+        "variance": 1.248,
+        "scenario": {
+          "high_pace": 0.82,
+          "slow_pace": 0.82,
+          "normal": 0.83
+        }
+      },
+      "5": {
+        "horse_name": "エーデルゼーレ",
+        "top3_rate": 0.689,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.041,
+        "variance": 1.337,
+        "scenario": {
+          "high_pace": 0.69,
+          "slow_pace": 0.69,
+          "normal": 0.69
+        }
+      },
+      "6": {
+        "horse_name": "カレンラップスター",
+        "top3_rate": 0.358,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.148,
+        "variance": 1.535,
+        "scenario": {
+          "high_pace": 0.36,
+          "slow_pace": 0.35,
+          "normal": 0.36
+        }
+      },
+      "14": {
+        "horse_name": "ヤマニンヘルシェ",
+        "top3_rate": 0.095,
+        "top3_std": 0.014,
+        "is_stable": true,
+        "out_of_board_rate": 0.465,
+        "variance": 1.664,
+        "scenario": {
+          "high_pace": 0.09,
+          "slow_pace": 0.09,
+          "normal": 0.09
+        }
+      },
+      "race_volatility": 1.59,
+      "is_volatile_race": true
+    }
+  },
+  "202606050810": {
+    "race_name": "フェアウェルS",
+    "race_date": "2026-12-27",
+    "start_time": "14:50",
+    "venue": "中山",
+    "course_info": "芝1200m",
+    "honmei": {
+      "horse_number": 13,
+      "horse_name": "ワンダラー",
+      "prob": 0.3825
+    },
+    "taikou": {
+      "horse_number": 1,
+      "horse_name": "タカネノハナコサン",
+      "prob": 0.3486
+    },
+    "ana": {
+      "horse_number": 3,
+      "horse_name": "ハードセルツァー",
+      "prob": 0.3367
+    },
+    "predicted_top3_nums": [
+      13,
+      1,
+      3
+    ],
+    "predicted_top5_nums": [
+      13,
+      1,
+      3,
+      10,
+      7,
+      9
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 13,
+        "horse_name": "ワンダラー",
+        "ev_score": 7.421,
+        "prob": 0.3825
+      },
+      {
+        "horse_number": 1,
+        "horse_name": "タカネノハナコサン",
+        "ev_score": 6.764,
+        "prob": 0.3486
+      },
+      {
+        "horse_number": 3,
+        "horse_name": "ハードセルツァー",
+        "ev_score": 6.532,
+        "prob": 0.3367
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 1,
+    "confidence_stars": "★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "13": {
+        "horse_name": "ワンダラー",
+        "top3_rate": 0.545,
+        "top3_std": 0.017,
+        "is_stable": true,
+        "out_of_board_rate": 0.266,
+        "variance": 2.907,
+        "scenario": {
+          "high_pace": 0.55,
+          "slow_pace": 0.54,
+          "normal": 0.54
+        }
+      },
+      "1": {
+        "horse_name": "タカネノハナコサン",
+        "top3_rate": 0.418,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.377,
+        "variance": 3.131,
+        "scenario": {
+          "high_pace": 0.42,
+          "slow_pace": 0.42,
+          "normal": 0.42
+        }
+      },
+      "3": {
+        "horse_name": "ハードセルツァー",
+        "top3_rate": 0.378,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.412,
+        "variance": 3.205,
+        "scenario": {
+          "high_pace": 0.38,
+          "slow_pace": 0.38,
+          "normal": 0.37
+        }
+      },
+      "10": {
+        "horse_name": "ショウナンハクウン",
+        "top3_rate": 0.369,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.419,
+        "variance": 3.227,
+        "scenario": {
+          "high_pace": 0.37,
+          "slow_pace": 0.36,
+          "normal": 0.37
+        }
+      },
+      "7": {
+        "horse_name": "キャリーグレイス",
+        "top3_rate": 0.337,
+        "top3_std": 0.022,
+        "is_stable": true,
+        "out_of_board_rate": 0.452,
+        "variance": 3.232,
+        "scenario": {
+          "high_pace": 0.33,
+          "slow_pace": 0.34,
+          "normal": 0.34
+        }
+      },
+      "race_volatility": 3.099,
+      "is_volatile_race": true
+    }
+  },
+  "202606050812": {
+    "race_name": "ファイナルS",
+    "race_date": "2026-12-27",
+    "start_time": "16:25",
+    "venue": "中山",
+    "course_info": "芝1600m",
+    "honmei": {
+      "horse_number": 13,
+      "horse_name": "インパクトシー",
+      "prob": 0.525
+    },
+    "taikou": {
+      "horse_number": 12,
+      "horse_name": "クレパスキュラー",
+      "prob": 0.4099
+    },
+    "ana": {
+      "horse_number": 8,
+      "horse_name": "ジャサルディア",
+      "prob": 0.3807
+    },
+    "predicted_top3_nums": [
+      13,
+      12,
+      8
+    ],
+    "predicted_top5_nums": [
+      13,
+      12,
+      8,
+      3,
+      1,
+      15
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 14,
+        "horse_name": "マテンロウブラボー",
+        "ev_score": 6.437,
+        "prob": 0.2349
+      },
+      {
+        "horse_number": 7,
+        "horse_name": "フライングブレード",
+        "ev_score": 5.718,
+        "prob": 0.0899
+      },
+      {
+        "horse_number": 6,
+        "horse_name": "コスモアンソロジー",
+        "ev_score": 5.078,
+        "prob": 0.1305
+      }
+    ],
+    "ana_horse_num": 14,
+    "is_grade": false,
+    "confidence": 3,
+    "confidence_stars": "★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "13": {
+        "horse_name": "インパクトシー",
+        "top3_rate": 0.895,
+        "top3_std": 0.011,
+        "is_stable": true,
+        "out_of_board_rate": 0.033,
+        "variance": 1.448,
+        "scenario": {
+          "high_pace": 0.9,
+          "slow_pace": 0.89,
+          "normal": 0.89
+        }
+      },
+      "12": {
+        "horse_name": "クレパスキュラー",
+        "top3_rate": 0.62,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.177,
+        "variance": 2.422,
+        "scenario": {
+          "high_pace": 0.63,
+          "slow_pace": 0.62,
+          "normal": 0.61
+        }
+      },
+      "8": {
+        "horse_name": "ジャサルディア",
+        "top3_rate": 0.514,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.243,
+        "variance": 2.655,
+        "scenario": {
+          "high_pace": 0.5,
+          "slow_pace": 0.5,
+          "normal": 0.54
+        }
+      },
+      "3": {
+        "horse_name": "マクリール",
+        "top3_rate": 0.28,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.448,
+        "variance": 3.198,
+        "scenario": {
+          "high_pace": 0.27,
+          "slow_pace": 0.28,
+          "normal": 0.29
+        }
+      },
+      "1": {
+        "horse_name": "チャンネルトンネル",
+        "top3_rate": 0.165,
+        "top3_std": 0.014,
+        "is_stable": true,
+        "out_of_board_rate": 0.61,
+        "variance": 3.454,
+        "scenario": {
+          "high_pace": 0.16,
+          "slow_pace": 0.16,
+          "normal": 0.17
+        }
+      },
+      "race_volatility": 3.081,
+      "is_volatile_race": true
+    }
+  },
+  "202609050807": {
+    "race_name": "3歳以上1勝クラス",
+    "race_date": "2026-12-27",
+    "start_time": "12:55",
+    "venue": "阪神",
+    "course_info": "芝1400m",
+    "honmei": {
+      "horse_number": 10,
+      "horse_name": "ハグレジョー",
+      "prob": 0.3884
+    },
+    "taikou": {
+      "horse_number": 1,
+      "horse_name": "ココロザスノ",
+      "prob": 0.33
+    },
+    "ana": {
+      "horse_number": 12,
+      "horse_name": "セッシュウ",
+      "prob": 0.3185
+    },
+    "predicted_top3_nums": [
+      10,
+      1,
+      12
+    ],
+    "predicted_top5_nums": [
+      10,
+      1,
+      12,
+      13,
+      15,
+      6
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 10,
+        "horse_name": "ハグレジョー",
+        "ev_score": 7.534,
+        "prob": 0.3884
+      },
+      {
+        "horse_number": 1,
+        "horse_name": "ココロザスノ",
+        "ev_score": 6.402,
+        "prob": 0.33
+      },
+      {
+        "horse_number": 12,
+        "horse_name": "セッシュウ",
+        "ev_score": 6.179,
+        "prob": 0.3185
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 1,
+    "confidence_stars": "★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（クラス戦: 特別戦/重賞に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "10": {
+        "horse_name": "ハグレジョー",
+        "top3_rate": 0.566,
+        "top3_std": 0.022,
+        "is_stable": true,
+        "out_of_board_rate": 0.275,
+        "variance": 3.428,
+        "scenario": {
+          "high_pace": 0.58,
+          "slow_pace": 0.55,
+          "normal": 0.57
+        }
+      },
+      "1": {
+        "horse_name": "ココロザスノ",
+        "top3_rate": 0.368,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.454,
+        "variance": 3.976,
+        "scenario": {
+          "high_pace": 0.37,
+          "slow_pace": 0.37,
+          "normal": 0.36
+        }
+      },
+      "12": {
+        "horse_name": "セッシュウ",
+        "top3_rate": 0.317,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.497,
+        "variance": 4.016,
+        "scenario": {
+          "high_pace": 0.31,
+          "slow_pace": 0.31,
+          "normal": 0.33
+        }
+      },
+      "13": {
+        "horse_name": "モズジェネラル",
+        "top3_rate": 0.306,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.508,
+        "variance": 4.047,
+        "scenario": {
+          "high_pace": 0.29,
+          "slow_pace": 0.31,
+          "normal": 0.32
+        }
+      },
+      "15": {
+        "horse_name": "オリビアサンライズ",
+        "top3_rate": 0.248,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.583,
+        "variance": 4.158,
+        "scenario": {
+          "high_pace": 0.24,
+          "slow_pace": 0.25,
+          "normal": 0.25
+        }
+      },
+      "race_volatility": 3.964,
+      "is_volatile_race": true
+    }
+  },
+  "202609050808": {
+    "race_name": "3歳以上2勝クラス",
+    "race_date": "2026-12-27",
+    "start_time": "13:25",
+    "venue": "阪神",
+    "course_info": "芝2000m",
+    "honmei": {
+      "horse_number": 6,
+      "horse_name": "ジョイエッロ",
+      "prob": 0.4573
+    },
+    "taikou": {
+      "horse_number": 3,
+      "horse_name": "ホウオウタイタン",
+      "prob": 0.3768
+    },
+    "ana": {
+      "horse_number": 7,
+      "horse_name": "ディーリライズ",
+      "prob": 0.3336
+    },
+    "predicted_top3_nums": [
+      6,
+      3,
+      7
+    ],
+    "predicted_top5_nums": [
+      6,
+      3,
+      7,
+      9,
+      10,
+      5
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 6,
+        "horse_name": "ジョイエッロ",
+        "ev_score": 8.871,
+        "prob": 0.4573
+      },
+      {
+        "horse_number": 3,
+        "horse_name": "ホウオウタイタン",
+        "ev_score": 7.309,
+        "prob": 0.3768
+      },
+      {
+        "horse_number": 7,
+        "horse_name": "ディーリライズ",
+        "ev_score": 6.472,
+        "prob": 0.3336
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 3,
+    "confidence_stars": "★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（クラス戦: 特別戦/重賞に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "6": {
+        "horse_name": "ジョイエッロ",
+        "top3_rate": 0.837,
+        "top3_std": 0.015,
+        "is_stable": true,
+        "out_of_board_rate": 0.06,
+        "variance": 1.682,
+        "scenario": {
+          "high_pace": 0.83,
+          "slow_pace": 0.84,
+          "normal": 0.84
+        }
+      },
+      "3": {
+        "horse_name": "ホウオウタイタン",
+        "top3_rate": 0.606,
+        "top3_std": 0.025,
+        "is_stable": true,
+        "out_of_board_rate": 0.184,
+        "variance": 2.252,
+        "scenario": {
+          "high_pace": 0.61,
+          "slow_pace": 0.61,
+          "normal": 0.6
+        }
+      },
+      "7": {
+        "horse_name": "ディーリライズ",
+        "top3_rate": 0.453,
+        "top3_std": 0.028,
+        "is_stable": true,
+        "out_of_board_rate": 0.295,
+        "variance": 2.453,
+        "scenario": {
+          "high_pace": 0.46,
+          "slow_pace": 0.45,
+          "normal": 0.45
+        }
+      },
+      "9": {
+        "horse_name": "メイショウピリカ",
+        "top3_rate": 0.226,
+        "top3_std": 0.014,
+        "is_stable": true,
+        "out_of_board_rate": 0.535,
+        "variance": 2.582,
+        "scenario": {
+          "high_pace": 0.22,
+          "slow_pace": 0.23,
+          "normal": 0.23
+        }
+      },
+      "10": {
+        "horse_name": "フウセン",
+        "top3_rate": 0.208,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.551,
+        "variance": 2.557,
+        "scenario": {
+          "high_pace": 0.22,
+          "slow_pace": 0.2,
+          "normal": 0.21
+        }
+      },
+      "race_volatility": 2.386,
+      "is_volatile_race": true
+    }
+  },
+  "202609050809": {
+    "race_name": "フォーチュンC",
+    "race_date": "2026-12-27",
+    "start_time": "14:00",
+    "venue": "阪神",
+    "course_info": "芝1600m",
+    "honmei": {
+      "horse_number": 10,
+      "horse_name": "サーディンラン",
+      "prob": 0.6048
+    },
+    "taikou": {
+      "horse_number": 2,
+      "horse_name": "リカントロポ",
+      "prob": 0.4885
+    },
+    "ana": {
+      "horse_number": 4,
+      "horse_name": "アンダーザライト",
+      "prob": 0.3808
+    },
+    "predicted_top3_nums": [
+      10,
+      2,
+      4
+    ],
+    "predicted_top5_nums": [
+      10,
+      2,
+      4,
+      6,
+      5,
+      9
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 13,
+        "horse_name": "キスアンドクライ",
+        "ev_score": 6.468,
+        "prob": 0.2021
+      },
+      {
+        "horse_number": 12,
+        "horse_name": "セルズパワー",
+        "ev_score": 6.458,
+        "prob": 0.2131
+      },
+      {
+        "horse_number": 4,
+        "horse_name": "アンダーザライト",
+        "ev_score": 4.417,
+        "prob": 0.3808
+      }
+    ],
+    "ana_horse_num": 13,
+    "is_grade": false,
+    "confidence": 3,
+    "confidence_stars": "★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "10": {
+        "horse_name": "サーディンラン",
+        "top3_rate": 0.96,
+        "top3_std": 0.01,
+        "is_stable": true,
+        "out_of_board_rate": 0.008,
+        "variance": 0.932,
+        "scenario": {
+          "high_pace": 0.96,
+          "slow_pace": 0.96,
+          "normal": 0.96
+        }
+      },
+      "2": {
+        "horse_name": "リカントロポ",
+        "top3_rate": 0.809,
+        "top3_std": 0.017,
+        "is_stable": true,
+        "out_of_board_rate": 0.064,
+        "variance": 1.672,
+        "scenario": {
+          "high_pace": 0.81,
+          "slow_pace": 0.81,
+          "normal": 0.8
+        }
+      },
+      "4": {
+        "horse_name": "アンダーザライト",
+        "top3_rate": 0.457,
+        "top3_std": 0.022,
+        "is_stable": true,
+        "out_of_board_rate": 0.256,
+        "variance": 2.476,
+        "scenario": {
+          "high_pace": 0.46,
+          "slow_pace": 0.46,
+          "normal": 0.45
+        }
+      },
+      "6": {
+        "horse_name": "ミッキースターダム",
+        "top3_rate": 0.198,
+        "top3_std": 0.018,
+        "is_stable": true,
+        "out_of_board_rate": 0.526,
+        "variance": 2.992,
+        "scenario": {
+          "high_pace": 0.2,
+          "slow_pace": 0.2,
+          "normal": 0.2
+        }
+      },
+      "5": {
+        "horse_name": "イージーライダー",
+        "top3_rate": 0.191,
+        "top3_std": 0.021,
+        "is_stable": true,
+        "out_of_board_rate": 0.523,
+        "variance": 2.974,
+        "scenario": {
+          "high_pace": 0.18,
+          "slow_pace": 0.19,
+          "normal": 0.2
+        }
+      },
+      "race_volatility": 2.687,
+      "is_volatile_race": true
+    }
+  },
+  "202609050810": {
+    "race_name": "サンクフルS",
+    "race_date": "2026-12-27",
+    "start_time": "14:35",
+    "venue": "阪神",
+    "course_info": "芝2000m",
+    "honmei": {
+      "horse_number": 8,
+      "horse_name": "ミュージシャン",
+      "prob": 0.6387
+    },
+    "taikou": {
+      "horse_number": 12,
+      "horse_name": "クルミナーレ",
+      "prob": 0.5236
+    },
+    "ana": {
+      "horse_number": 1,
+      "horse_name": "リンクスティップ",
+      "prob": 0.4744
+    },
+    "predicted_top3_nums": [
+      8,
+      12,
+      1
+    ],
+    "predicted_top5_nums": [
+      8,
+      12,
+      1,
+      7,
+      6,
+      9
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 5,
+        "horse_name": "テーオーダグラス",
+        "ev_score": 7.106,
+        "prob": 0.1941
+      },
+      {
+        "horse_number": 2,
+        "horse_name": "ピンクジン",
+        "ev_score": 4.729,
+        "prob": 0.1032
+      },
+      {
+        "horse_number": 9,
+        "horse_name": "パフュームセント",
+        "ev_score": 4.112,
+        "prob": 0.3399
+      }
+    ],
+    "ana_horse_num": 5,
+    "is_grade": false,
+    "confidence": 4,
+    "confidence_stars": "★★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "8": {
+        "horse_name": "ミュージシャン",
+        "top3_rate": 0.922,
+        "top3_std": 0.011,
+        "is_stable": true,
+        "out_of_board_rate": 0.013,
+        "variance": 1.114,
+        "scenario": {
+          "high_pace": 0.92,
+          "slow_pace": 0.92,
+          "normal": 0.92
+        }
+      },
+      "12": {
+        "horse_name": "クルミナーレ",
+        "top3_rate": 0.669,
+        "top3_std": 0.025,
+        "is_stable": true,
+        "out_of_board_rate": 0.08,
+        "variance": 1.622,
+        "scenario": {
+          "high_pace": 0.67,
+          "slow_pace": 0.68,
+          "normal": 0.65
+        }
+      },
+      "1": {
+        "horse_name": "リンクスティップ",
+        "top3_rate": 0.491,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.16,
+        "variance": 1.77,
+        "scenario": {
+          "high_pace": 0.49,
+          "slow_pace": 0.48,
+          "normal": 0.51
+        }
+      },
+      "7": {
+        "horse_name": "ゴッドエスパーダ",
+        "top3_rate": 0.477,
+        "top3_std": 0.023,
+        "is_stable": true,
+        "out_of_board_rate": 0.17,
+        "variance": 1.789,
+        "scenario": {
+          "high_pace": 0.47,
+          "slow_pace": 0.48,
+          "normal": 0.48
+        }
+      },
+      "6": {
+        "horse_name": "レジェンドシップ",
+        "top3_rate": 0.269,
+        "top3_std": 0.021,
+        "is_stable": true,
+        "out_of_board_rate": 0.338,
+        "variance": 1.909,
+        "scenario": {
+          "high_pace": 0.28,
+          "slow_pace": 0.26,
+          "normal": 0.27
+        }
+      },
+      "race_volatility": 1.743,
+      "is_volatile_race": true
+    }
+  },
+  "202609050811": {
+    "race_name": "ギャラクシーS",
+    "race_date": "2026-12-27",
+    "start_time": "15:15",
+    "venue": "阪神",
+    "course_info": "芝1400m",
+    "honmei": {
+      "horse_number": 11,
+      "horse_name": "エストレヤデベレン",
+      "prob": 0.4234
+    },
+    "taikou": {
+      "horse_number": 10,
+      "horse_name": "ヨリノレジェンド",
+      "prob": 0.3485
+    },
+    "ana": {
+      "horse_number": 9,
+      "horse_name": "ドンレパルス",
+      "prob": 0.2987
+    },
+    "predicted_top3_nums": [
+      11,
+      10,
+      9
+    ],
+    "predicted_top5_nums": [
+      11,
+      10,
+      9,
+      2,
+      8,
+      4
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 11,
+        "horse_name": "エストレヤデベレン",
+        "ev_score": 8.214,
+        "prob": 0.4234
+      },
+      {
+        "horse_number": 10,
+        "horse_name": "ヨリノレジェンド",
+        "ev_score": 6.762,
+        "prob": 0.3485
+      },
+      {
+        "horse_number": 9,
+        "horse_name": "ドンレパルス",
+        "ev_score": 5.796,
+        "prob": 0.2987
+      }
+    ],
+    "ana_horse_num": null,
+    "is_grade": false,
+    "confidence": 3,
+    "confidence_stars": "★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "11": {
+        "horse_name": "エストレヤデベレン",
+        "top3_rate": 0.722,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.144,
+        "variance": 2.556,
+        "scenario": {
+          "high_pace": 0.74,
+          "slow_pace": 0.72,
+          "normal": 0.71
+        }
+      },
+      "10": {
+        "horse_name": "ヨリノレジェンド",
+        "top3_rate": 0.469,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.33,
+        "variance": 3.358,
+        "scenario": {
+          "high_pace": 0.47,
+          "slow_pace": 0.47,
+          "normal": 0.47
+        }
+      },
+      "9": {
+        "horse_name": "ドンレパルス",
+        "top3_rate": 0.302,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.498,
+        "variance": 3.737,
+        "scenario": {
+          "high_pace": 0.3,
+          "slow_pace": 0.31,
+          "normal": 0.3
+        }
+      },
+      "2": {
+        "horse_name": "ナイトアクアリウム",
+        "top3_rate": 0.279,
+        "top3_std": 0.016,
+        "is_stable": true,
+        "out_of_board_rate": 0.527,
+        "variance": 3.731,
+        "scenario": {
+          "high_pace": 0.28,
+          "slow_pace": 0.28,
+          "normal": 0.28
+        }
+      },
+      "8": {
+        "horse_name": "ニシキギミッチー",
+        "top3_rate": 0.23,
+        "top3_std": 0.019,
+        "is_stable": true,
+        "out_of_board_rate": 0.586,
+        "variance": 3.802,
+        "scenario": {
+          "high_pace": 0.23,
+          "slow_pace": 0.23,
+          "normal": 0.23
+        }
+      },
+      "race_volatility": 3.569,
+      "is_volatile_race": true
+    }
+  },
+  "202609050812": {
+    "race_name": "カウントダウンS",
+    "race_date": "2026-12-27",
+    "start_time": "16:05",
+    "venue": "阪神",
+    "course_info": "芝1200m",
+    "honmei": {
+      "horse_number": 9,
+      "horse_name": "ゼロヴィジビリティ",
+      "prob": 0.6045
+    },
+    "taikou": {
+      "horse_number": 7,
+      "horse_name": "モーデン",
+      "prob": 0.4524
+    },
+    "ana": {
+      "horse_number": 4,
+      "horse_name": "ディアドコス",
+      "prob": 0.4302
+    },
+    "predicted_top3_nums": [
+      9,
+      7,
+      4
+    ],
+    "predicted_top5_nums": [
+      9,
+      7,
+      4,
+      6,
+      2,
+      1
+    ],
+    "ev_top3": [
+      {
+        "horse_number": 12,
+        "horse_name": "モジャーリオ",
+        "ev_score": 7.214,
+        "prob": 0.2993
+      },
+      {
+        "horse_number": 11,
+        "horse_name": "ビーコング",
+        "ev_score": 5.662,
+        "prob": 0.2105
+      },
+      {
+        "horse_number": 2,
+        "horse_name": "ルーフ",
+        "ev_score": 5.112,
+        "prob": 0.3652
+      }
+    ],
+    "ana_horse_num": 12,
+    "is_grade": false,
+    "confidence": 4,
+    "confidence_stars": "★★★★",
+    "bet_strategy": {
+      "fukusho": [],
+      "umaren": [],
+      "wide": [],
+      "sanrenpuku": {},
+      "total_points": 0,
+      "total_cost": 0,
+      "strategy_note": "見送り（古馬特別: 重賞/3歳特別に厳選）",
+      "use_wide": false
+    },
+    "simulation": {
+      "9": {
+        "horse_name": "ゼロヴィジビリティ",
+        "top3_rate": 0.93,
+        "top3_std": 0.011,
+        "is_stable": true,
+        "out_of_board_rate": 0.016,
+        "variance": 1.129,
+        "scenario": {
+          "high_pace": 0.93,
+          "slow_pace": 0.93,
+          "normal": 0.93
+        }
+      },
+      "7": {
+        "horse_name": "モーデン",
+        "top3_rate": 0.563,
+        "top3_std": 0.024,
+        "is_stable": true,
+        "out_of_board_rate": 0.169,
+        "variance": 2.0,
+        "scenario": {
+          "high_pace": 0.56,
+          "slow_pace": 0.57,
+          "normal": 0.55
+        }
+      },
+      "4": {
+        "horse_name": "ディアドコス",
+        "top3_rate": 0.483,
+        "top3_std": 0.022,
+        "is_stable": true,
+        "out_of_board_rate": 0.219,
+        "variance": 2.085,
+        "scenario": {
+          "high_pace": 0.48,
+          "slow_pace": 0.47,
+          "normal": 0.5
+        }
+      },
+      "6": {
+        "horse_name": "シカゴスティング",
+        "top3_rate": 0.433,
+        "top3_std": 0.022,
+        "is_stable": true,
+        "out_of_board_rate": 0.244,
+        "variance": 2.15,
+        "scenario": {
+          "high_pace": 0.43,
+          "slow_pace": 0.43,
+          "normal": 0.43
+        }
+      },
+      "2": {
+        "horse_name": "ルーフ",
+        "top3_rate": 0.257,
+        "top3_std": 0.02,
+        "is_stable": true,
+        "out_of_board_rate": 0.427,
+        "variance": 2.338,
+        "scenario": {
+          "high_pace": 0.26,
+          "slow_pace": 0.25,
+          "normal": 0.26
+        }
+      },
+      "race_volatility": 2.068,
+      "is_volatile_race": true
+    }
   }
 }
