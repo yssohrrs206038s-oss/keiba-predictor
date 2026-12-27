@@ -366,17 +366,20 @@
     "honmei": {
       "horse_number": 2,
       "horse_name": "ダノンデサイル",
-      "prob": 0.5643
+      "prob": 0.5643,
+      "odds": 5.1
     },
     "taikou": {
       "horse_number": 9,
       "horse_name": "スティンガーグラス",
-      "prob": 0.5393
+      "prob": 0.5393,
+      "odds": 82.3
     },
     "ana": {
       "horse_number": 4,
       "horse_name": "アドマイヤテラ",
-      "prob": 0.5359
+      "prob": 0.5359,
+      "odds": 72.0
     },
     "predicted_top3_nums": [
       2,
@@ -393,22 +396,28 @@
     ],
     "ev_top3": [
       {
-        "horse_number": 2,
-        "horse_name": "ダノンデサイル",
-        "ev_score": 10.948,
-        "prob": 0.5643
-      },
-      {
         "horse_number": 9,
         "horse_name": "スティンガーグラス",
-        "ev_score": 10.462,
-        "prob": 0.5393
+        "ev_score": 44.384,
+        "prob": 0.5393,
+        "odds": 82.3,
+        "popularity": 16
       },
       {
         "horse_number": 4,
         "horse_name": "アドマイヤテラ",
-        "ev_score": 10.396,
-        "prob": 0.5359
+        "ev_score": 38.585,
+        "prob": 0.5359,
+        "odds": 72.0,
+        "popularity": 12
+      },
+      {
+        "horse_number": 2,
+        "horse_name": "ダノンデサイル",
+        "ev_score": 2.878,
+        "prob": 0.5643,
+        "odds": 5.1,
+        "popularity": 2
       }
     ],
     "ana_horse_num": null,
@@ -2437,17 +2446,20 @@
     "honmei": {
       "horse_number": 13,
       "horse_name": "ワンダラー",
-      "prob": 0.3825
+      "prob": 0.3825,
+      "odds": 8.8
     },
     "taikou": {
       "horse_number": 1,
       "horse_name": "タカネノハナコサン",
-      "prob": 0.3486
+      "prob": 0.3486,
+      "odds": 6.6
     },
     "ana": {
       "horse_number": 3,
       "horse_name": "ハードセルツァー",
-      "prob": 0.3367
+      "prob": 0.3367,
+      "odds": 2.6
     },
     "predicted_top3_nums": [
       13,
@@ -2466,20 +2478,26 @@
       {
         "horse_number": 13,
         "horse_name": "ワンダラー",
-        "ev_score": 7.421,
-        "prob": 0.3825
+        "ev_score": 3.366,
+        "prob": 0.3825,
+        "odds": 8.8,
+        "popularity": 4
       },
       {
         "horse_number": 1,
         "horse_name": "タカネノハナコサン",
-        "ev_score": 6.764,
-        "prob": 0.3486
+        "ev_score": 2.301,
+        "prob": 0.3486,
+        "odds": 6.6,
+        "popularity": 3
       },
       {
         "horse_number": 3,
         "horse_name": "ハードセルツァー",
-        "ev_score": 6.532,
-        "prob": 0.3367
+        "ev_score": 0.875,
+        "prob": 0.3367,
+        "odds": 2.6,
+        "popularity": 1
       }
     ],
     "ana_horse_num": null,
@@ -2575,17 +2593,20 @@
     "honmei": {
       "horse_number": 13,
       "horse_name": "インパクトシー",
-      "prob": 0.525
+      "prob": 0.525,
+      "odds": 4.7
     },
     "taikou": {
       "horse_number": 12,
       "horse_name": "クレパスキュラー",
-      "prob": 0.4099
+      "prob": 0.4099,
+      "odds": 4.9
     },
     "ana": {
       "horse_number": 8,
       "horse_name": "ジャサルディア",
-      "prob": 0.3807
+      "prob": 0.3807,
+      "odds": 6.3
     },
     "predicted_top3_nums": [
       13,
@@ -2604,20 +2625,26 @@
       {
         "horse_number": 14,
         "horse_name": "マテンロウブラボー",
-        "ev_score": 6.437,
-        "prob": 0.2349
+        "ev_score": 5.614,
+        "prob": 0.2349,
+        "odds": 23.9,
+        "popularity": 11
       },
       {
         "horse_number": 7,
         "horse_name": "フライングブレード",
-        "ev_score": 5.718,
-        "prob": 0.0899
+        "ev_score": 5.601,
+        "prob": 0.0899,
+        "odds": 62.3,
+        "popularity": 15
       },
       {
         "horse_number": 6,
         "horse_name": "コスモアンソロジー",
-        "ev_score": 5.078,
-        "prob": 0.1305
+        "ev_score": 3.85,
+        "prob": 0.1305,
+        "odds": 29.5,
+        "popularity": 12
       }
     ],
     "ana_horse_num": 14,
@@ -2713,17 +2740,20 @@
     "honmei": {
       "horse_number": 10,
       "horse_name": "ハグレジョー",
-      "prob": 0.3884
+      "prob": 0.3884,
+      "odds": 6.5
     },
     "taikou": {
       "horse_number": 1,
       "horse_name": "ココロザスノ",
-      "prob": 0.33
+      "prob": 0.33,
+      "odds": 70.1
     },
     "ana": {
       "horse_number": 12,
       "horse_name": "セッシュウ",
-      "prob": 0.3185
+      "prob": 0.3185,
+      "odds": 3.1
     },
     "predicted_top3_nums": [
       10,
@@ -2740,22 +2770,28 @@
     ],
     "ev_top3": [
       {
-        "horse_number": 10,
-        "horse_name": "ハグレジョー",
-        "ev_score": 7.534,
-        "prob": 0.3884
-      },
-      {
         "horse_number": 1,
         "horse_name": "ココロザスノ",
-        "ev_score": 6.402,
-        "prob": 0.33
+        "ev_score": 23.133,
+        "prob": 0.33,
+        "odds": 70.1,
+        "popularity": 15
+      },
+      {
+        "horse_number": 10,
+        "horse_name": "ハグレジョー",
+        "ev_score": 2.525,
+        "prob": 0.3884,
+        "odds": 6.5,
+        "popularity": 3
       },
       {
         "horse_number": 12,
         "horse_name": "セッシュウ",
-        "ev_score": 6.179,
-        "prob": 0.3185
+        "ev_score": 0.987,
+        "prob": 0.3185,
+        "odds": 3.1,
+        "popularity": 1
       }
     ],
     "ana_horse_num": null,
@@ -2851,17 +2887,20 @@
     "honmei": {
       "horse_number": 6,
       "horse_name": "ジョイエッロ",
-      "prob": 0.4573
+      "prob": 0.4573,
+      "odds": 3.8
     },
     "taikou": {
       "horse_number": 3,
       "horse_name": "ホウオウタイタン",
-      "prob": 0.3768
+      "prob": 0.3768,
+      "odds": 8.7
     },
     "ana": {
       "horse_number": 7,
       "horse_name": "ディーリライズ",
-      "prob": 0.3336
+      "prob": 0.3336,
+      "odds": 15.2
     },
     "predicted_top3_nums": [
       6,
@@ -2878,22 +2917,28 @@
     ],
     "ev_top3": [
       {
-        "horse_number": 6,
-        "horse_name": "ジョイエッロ",
-        "ev_score": 8.871,
-        "prob": 0.4573
+        "horse_number": 7,
+        "horse_name": "ディーリライズ",
+        "ev_score": 5.071,
+        "prob": 0.3336,
+        "odds": 15.2,
+        "popularity": 8
       },
       {
         "horse_number": 3,
         "horse_name": "ホウオウタイタン",
-        "ev_score": 7.309,
-        "prob": 0.3768
+        "ev_score": 3.278,
+        "prob": 0.3768,
+        "odds": 8.7,
+        "popularity": 5
       },
       {
-        "horse_number": 7,
-        "horse_name": "ディーリライズ",
-        "ev_score": 6.472,
-        "prob": 0.3336
+        "horse_number": 6,
+        "horse_name": "ジョイエッロ",
+        "ev_score": 1.738,
+        "prob": 0.4573,
+        "odds": 3.8,
+        "popularity": 2
       }
     ],
     "ana_horse_num": null,
@@ -2989,17 +3034,20 @@
     "honmei": {
       "horse_number": 10,
       "horse_name": "サーディンラン",
-      "prob": 0.6048
+      "prob": 0.6048,
+      "odds": 4.3
     },
     "taikou": {
       "horse_number": 2,
       "horse_name": "リカントロポ",
-      "prob": 0.4885
+      "prob": 0.4885,
+      "odds": 6.2
     },
     "ana": {
       "horse_number": 4,
       "horse_name": "アンダーザライト",
-      "prob": 0.3808
+      "prob": 0.3808,
+      "odds": 11.5
     },
     "predicted_top3_nums": [
       10,
@@ -3016,22 +3064,28 @@
     ],
     "ev_top3": [
       {
-        "horse_number": 13,
-        "horse_name": "キスアンドクライ",
-        "ev_score": 6.468,
-        "prob": 0.2021
-      },
-      {
         "horse_number": 12,
         "horse_name": "セルズパワー",
-        "ev_score": 6.458,
-        "prob": 0.2131
+        "ev_score": 5.455,
+        "prob": 0.2131,
+        "odds": 25.6,
+        "popularity": 12
+      },
+      {
+        "horse_number": 13,
+        "horse_name": "キスアンドクライ",
+        "ev_score": 4.729,
+        "prob": 0.2021,
+        "odds": 23.4,
+        "popularity": 11
       },
       {
         "horse_number": 4,
         "horse_name": "アンダーザライト",
-        "ev_score": 4.417,
-        "prob": 0.3808
+        "ev_score": 4.379,
+        "prob": 0.3808,
+        "odds": 11.5,
+        "popularity": 6
       }
     ],
     "ana_horse_num": 13,
@@ -3265,17 +3319,20 @@
     "honmei": {
       "horse_number": 11,
       "horse_name": "エストレヤデベレン",
-      "prob": 0.4234
+      "prob": 0.4234,
+      "odds": 14.0
     },
     "taikou": {
       "horse_number": 10,
       "horse_name": "ヨリノレジェンド",
-      "prob": 0.3485
+      "prob": 0.3485,
+      "odds": 4.8
     },
     "ana": {
       "horse_number": 9,
       "horse_name": "ドンレパルス",
-      "prob": 0.2987
+      "prob": 0.2987,
+      "odds": 37.7
     },
     "predicted_top3_nums": [
       11,
@@ -3292,22 +3349,28 @@
     ],
     "ev_top3": [
       {
+        "horse_number": 9,
+        "horse_name": "ドンレパルス",
+        "ev_score": 11.261,
+        "prob": 0.2987,
+        "odds": 37.7,
+        "popularity": 12
+      },
+      {
         "horse_number": 11,
         "horse_name": "エストレヤデベレン",
-        "ev_score": 8.214,
-        "prob": 0.4234
+        "ev_score": 5.928,
+        "prob": 0.4234,
+        "odds": 14.0,
+        "popularity": 7
       },
       {
         "horse_number": 10,
         "horse_name": "ヨリノレジェンド",
-        "ev_score": 6.762,
-        "prob": 0.3485
-      },
-      {
-        "horse_number": 9,
-        "horse_name": "ドンレパルス",
-        "ev_score": 5.796,
-        "prob": 0.2987
+        "ev_score": 1.673,
+        "prob": 0.3485,
+        "odds": 4.8,
+        "popularity": 1
       }
     ],
     "ana_horse_num": null,
@@ -3403,17 +3466,20 @@
     "honmei": {
       "horse_number": 9,
       "horse_name": "ゼロヴィジビリティ",
-      "prob": 0.6045
+      "prob": 0.6045,
+      "odds": 4.9
     },
     "taikou": {
       "horse_number": 7,
       "horse_name": "モーデン",
-      "prob": 0.4524
+      "prob": 0.4524,
+      "odds": 8.0
     },
     "ana": {
       "horse_number": 4,
       "horse_name": "ディアドコス",
-      "prob": 0.4302
+      "prob": 0.4302,
+      "odds": 6.3
     },
     "predicted_top3_nums": [
       9,
@@ -3430,22 +3496,28 @@
     ],
     "ev_top3": [
       {
-        "horse_number": 12,
-        "horse_name": "モジャーリオ",
-        "ev_score": 7.214,
-        "prob": 0.2993
-      },
-      {
         "horse_number": 11,
         "horse_name": "ビーコング",
-        "ev_score": 5.662,
-        "prob": 0.2105
+        "ev_score": 7.325,
+        "prob": 0.2105,
+        "odds": 34.8,
+        "popularity": 12
+      },
+      {
+        "horse_number": 12,
+        "horse_name": "モジャーリオ",
+        "ev_score": 5.328,
+        "prob": 0.2993,
+        "odds": 17.8,
+        "popularity": 9
       },
       {
         "horse_number": 2,
         "horse_name": "ルーフ",
-        "ev_score": 5.112,
-        "prob": 0.3652
+        "ev_score": 5.222,
+        "prob": 0.3652,
+        "odds": 14.3,
+        "popularity": 8
       }
     ],
     "ana_horse_num": 12,
